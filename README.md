@@ -88,6 +88,7 @@
 * [Frauen in Bern](https://chat.whatsapp.com/DD71nPgFRgs55RAGAwfpeq) - информация на немецком языке про языковые встречи и прочие мероприятия в Берне для женщин со всего мира, а также для детей и семей
 * [Girls Romandie](https://chat.whatsapp.com/JvFIYky2jLR3JpJxW1lZsD)
 * [Мамы Люцерна](https://chat.whatsapp.com/Ds9W0zUnYSLG92m4Y5f6CG)
+* [Чат Женевы](https://chat.whatsapp.com/K7zFIZr0I2ACR5js0aGwY6) - общение в Женеве на русском
 
 #### Боты Telegram:
 * @swisscorona_bot - Swiss Coronavirus Stats
